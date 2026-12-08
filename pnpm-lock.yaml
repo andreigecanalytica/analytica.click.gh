@@ -205,8 +205,8 @@ catalogs:
       specifier: 0.28.2
       version: 0.28.2
     eslint-config-e7npm:
-      specifier: 0.1.77
-      version: 0.1.77
+      specifier: 0.1.79
+      version: 0.1.79
     oxfmt:
       specifier: 0.77.0
       version: 0.77.0
@@ -251,7 +251,7 @@ importers:
         version: 0.28.2
       eslint-config-e7npm:
         specifier: 'catalog:'
-        version: 0.1.77(jiti@2.7.0)
+        version: 0.1.79(jiti@2.7.0)
       oxfmt:
         specifier: 'catalog:'
         version: 0.77.0
@@ -1502,8 +1502,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-e7npm@0.1.77:
-    resolution: {integrity: sha512-O//7BYvnBrLM+PgeH3dup7Jk2+UhsxxBPPVCs8EjcrjO2CjyrelWT4NaM96mSu031vsrc9bYemfl0ITtD+kOMQ==}
+  eslint-config-e7npm@0.1.79:
+    resolution: {integrity: sha512-yJ656khDVB73LWEsF3zpBRGoLmiS2boROGMgFm0w3W+EagcCvdv2r5jBsif1HAqkf2EG//AzLjdDSu9eOwBy7A==}
     hasBin: true
 
   eslint-config-prettier@10.1.8:
@@ -3546,7 +3546,7 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-e7npm@0.1.77(jiti@2.7.0):
+  eslint-config-e7npm@0.1.79(jiti@2.7.0):
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.14.0(jiti@2.7.0))
       eslint: 10.14.0(jiti@2.7.0)
